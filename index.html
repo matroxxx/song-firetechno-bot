@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>AI Песни | Генерация песен в Telegram</title>
+
+<meta name="description" content="Создавайте песни с помощью AI прямо в Telegram. Напишите текст или идею — бот сгенерирует полноценную песню с музыкой и вокалом. Пополняйте кредиты и создавайте новые треки." />
+
+<style>
+
+:root{
+--bg:#ffffff;
+--text:#111827;
+--muted:#6b7280;
+--border:#e5e7eb;
+--link:#2563eb;
+--card:#f9fafb;
+--accent:#eef2ff;
+--accentBorder:#c7d2fe;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+.wrap{
+max-width:980px;
+margin:0 auto;
+padding:28px 18px 64px;
+}
+
+header{
+padding-bottom:18px;
+border-bottom:1px solid var(--border);
+margin-bottom:18px;
+}
+
+h1{
+font-size:34px;
+line-height:1.15;
+margin:0 0 10px;
+}
+
+.sub{
+margin:0;
+color:var(--muted);
+max-width:850px;
+}
+
+h2{
+font-size:22px;
+margin:26px 0 10px;
+}
+
+p{margin:10px 0;}
+
+a{
+color:var(--link);
+text-decoration:none;
+}
+
+a:hover{text-decoration:underline;}
+
+.grid{
+display:grid;
+grid-template-columns:1fr;
+gap:12px;
+}
+
+@media (min-width:860px){
+.grid{grid-template-columns:1.2fr .8fr;}
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:14px;
+padding:16px 18px;
+}
+
+.hero{
+background:linear-gradient(180deg,var(--accent),#fff);
+border:1px solid var(--accentBorder);
+border-radius:16px;
+padding:18px 18px;
+}
+
+.btnrow{
+margin-top:12px;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.btn{
+display:inline-block;
+padding:11px 14px;
+border-radius:12px;
+border:1px solid var(--border);
+background:#fff;
+font-weight:700;
+}
+
+.btn.primary{
+border-color:var(--accentBorder);
+background:var(--accent);
+}
+
+.pillrow{
+margin-top:14px;
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+}
+
+.pill{
+display:inline-block;
+padding:6px 10px;
+border-radius:999px;
+border:1px solid var(--border);
+background:#fff;
+color:var(--muted);
+font-size:14px;
+}
+
+ul{margin:8px 0 12px 18px;}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:8px;
+}
+
+th,td{
+border:1px solid var(--border);
+padding:10px;
+text-align:left;
+vertical-align:top;
+}
+
+th{background:#f3f4f6;}
+
+.small{
+font-size:14px;
+color:var(--muted);
+}
+
+footer{
+margin-top:28px;
+color:var(--muted);
+font-size:14px;
+}
+
+.hr{
+height:1px;
+background:var(--border);
+margin:22px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<header>
+
+<div class="hero">
+
+<h1>AI Песни — создавайте музыку с помощью искусственного интеллекта</h1>
+
+<p class="sub">
+
+Telegram-бот позволяет создавать уникальные песни за несколько секунд.  
+Напишите текст или просто опишите идею — AI сгенерирует полноценную песню  
+с музыкой и вокалом.
+
+</p>
+
+<div class="btnrow">
+
+<a class="btn primary" href="https://t.me/your_song_bot" target="_blank">
+Открыть Telegram-бота
+</a>
+
+<a class="btn" href="#tariffs">
+Посмотреть пакеты кредитов
+</a>
+
+<a class="btn" href="#docs">
+Документы
+</a>
+
+</div>
+
+<div class="pillrow">
+
+<span class="pill">🎵 Генерация песен</span>
+<span class="pill">🤖 AI музыка</span>
+<span class="pill">🎤 Вокал + инструментал</span>
+<span class="pill">🎶 Любые жанры</span>
+<span class="pill">⚡ Создание за секунды</span>
+
+</div>
+
+</div>
+
+</header>
+
+
+<section class="grid">
+
+<div class="card">
+
+<h2>Как это работает</h2>
+
+<ol>
+
+<li>Откройте бота в Telegram</li>
+
+<li>Напишите текст песни или описание идеи</li>
+
+<li>AI создаст уникальную песню с музыкой и вокалом</li>
+
+</ol>
+
+<p>
+
+Каждая генерация песни использует <strong>1 кредит</strong>.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Что вы получите</h2>
+
+<ul>
+
+<li><strong>Генерация песен</strong> по тексту или описанию</li>
+
+<li><strong>Музыка и вокал</strong>, созданные AI</li>
+
+<li><strong>Разные стили</strong>: поп, рэп, рок и другие</li>
+
+<li><strong>Быстрая генерация</strong> — песня за несколько секунд</li>
+
+<li><strong>Простое использование</strong> прямо в Telegram</li>
+
+</ul>
+
+<p class="small">
+
+Песни генерируются автоматически с помощью искусственного интеллекта.
+
+</p>
+
+</div>
+
+</section>
+
+
+<section class="card">
+
+<h2>Примеры песен</h2>
+
+<p>Попробуйте создать песню:</p>
+
+<ul>
+
+<li>«Поп-песня о любви»</li>
+
+<li>«Рэп про стартапы»</li>
+
+<li>«Рок-песня о свободе»</li>
+
+<li>«Мотивирующая песня про успех»</li>
+
+</ul>
+
+</section>
+
+
+<section id="tariffs" class="card">
+
+<h2>Пакеты кредитов</h2>
+
+<p class="small">
+
+1 кредит = генерация одной песни.
+
+</p>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Пакет</th>
+<th>Кредиты</th>
+<th>Стоимость</th>
+<th>Что включено</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td><strong>Базовый пакет</strong></td>
+<td>10 кредитов</td>
+<td><strong>290 ₽</strong></td>
+<td>Создание до 10 песен</td>
+</tr>
+
+<tr>
+<td><strong>Популярный пакет</strong></td>
+<td>50 кредитов</td>
+<td><strong>990 ₽</strong></td>
+<td>Создание до 50 песен</td>
+</tr>
+
+</tbody>
+
+</table>
+
+<div class="btnrow">
+
+<a class="btn primary" href="https://t.me/your_song_bot" target="_blank">
+
+Открыть бота и купить кредиты
+
+</a>
+
+</div>
+
+<p class="small">
+
+После оплаты кредиты автоматически начисляются на ваш аккаунт в Telegram-боте.
+
+</p>
+
+</section>
+
+
+<section class="card">
+
+<h2>Условия предоставления услуг</h2>
+
+<ul>
+
+<li>Сервис предоставляет доступ к цифровому развлекательному сервису генерации песен.</li>
+
+<li>Песни создаются автоматически с помощью искусственного интеллекта.</li>
+
+<li>После оплаты кредиты начисляются автоматически.</li>
+
+<li>Каждая генерация песни списывает 1 кредит.</li>
+
+<li>Возврат средств возможен в случаях, предусмотренных законодательством РФ и публичной офертой.</li>
+
+</ul>
+
+</section>
+
+
+<section id="docs" class="card">
+
+<h2>Документы</h2>
+
+<ul>
+
+<li><a href="offer.html">Публичная оферта</a></li>
+
+<li><a href="privacy.html">Политика конфиденциальности</a></li>
+
+</ul>
+
+</section>
+
+
+<div class="hr"></div>
+
+
+<section class="grid">
+
+<div class="card">
+
+<h2>Контакты</h2>
+
+<p>
+
+Поддержка: <a href="mailto:taro-bot@mail.ru">taro-bot@mail.ru</a><br>
+
+Telegram поддержка: <a href="https://t.me/mirtarohelp">@mirtarohelp</a>
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Реквизиты</h2>
+
+<p>
+
+ИП Шамсиев Ринат Альбертович<br>
+
+ИНН: 590417211206<br>
+
+ОГРНИП: 320595800057412
+
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+
+© AI Песни — онлайн-сервис генерации музыки с помощью искусственного интеллекта.
+
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
